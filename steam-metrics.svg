@@ -119,7 +119,7 @@
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAwUCBAEGB//EACwQAAEEAQMDAwMEAwAAAAAAAAECAwQFEQAGIRIiMQcTFBZRYRUyQYFxkfH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQX/xAAdEQEAAQUBAQEAAAAAAAAAAAABAwACEVFhQRIT/9oADAMBAAIRAxEAPwDo1CaCFtmhNnURpEqWx2JZrw+650gdSjx+Rzqy1a7TktqVX7Tel9CihRRUDCVDyDx50hYJZibEUbZurzGkH5TqUqSkdKO3CuOdOvTu/rYNHLYl3MFL3z5Ci4t1KC4CrhYGfB8/bWzJYkbIZXO3aa5usOOQ/QjfkMehq133VCl2FDEb96dtlMNnIGV0hwMnA5I0aV9Oz6PcDMelZjTYsBx7D9cGFgFJ6VJ4+41n1HvaiTs+UxDtoLkhbrJSG3kuL4cSSeDzjGf60phynJczeDirRFqP0Ij5CUITgd3bhJx/3VijWwkcjnbu3naSyBexnymPA1d3mqDVF+R9Eph10ewdRHkAMSFhKDhCMnJB8efGth9M6xiVVz1TK2IlxM+QFp9pK+g9X7QSPA/jSShlbWl7Vo2LSwDEuNnvbkFpxvI7hkHODgDU4rex4zCw3dTW+t0khuwWM/kgHz+dSS7NjGiOfB2u+6qx24kJMiY9TQa5unPqPUw42zJbsevjJeDrPT0spBJ9xPBVj+fH96VKZlos93/Prota5+gk+xFUFII7sHIA58/61GT9ByG/Zet7B9skEpXPWU8f5Orb0vaMChvjW2gdmy4LjXVIlF1au09KASfufGkV3zYR4Vz6Prb3lJrfq9kyBjxPC7nd1//Z" alt="" />
+                                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mOcOnfpfwAGfgLYttYINwAAAABJRU5ErkJggg==" alt="" />
                                         <div>
                                             <div class="name">
                                                 <div>Video makers</div>
@@ -346,7 +346,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 1 Dec 2026, 01:40:48 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 1 Dec 2026, 16:03:36 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
