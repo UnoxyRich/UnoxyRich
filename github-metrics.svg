@@ -175,20 +175,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 57.7mb of code in 10208 edited files across 623 commits</small>
+                <small>estimation from 43.4mb of code in 8512 edited files across 614 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="218.40430392700017" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="218.40430392700017" y="0" width="104.76679537049678" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="323.17109929749694" y="0" width="41.81490027605015" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="364.9859995735471" y="0" width="31.578726093396273" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="396.56472566694333" y="0" width="30.24281837421256" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="426.80754404115595" y="0" width="24.364632366845964" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="451.1721764080019" y="0" width="7.861527440418363" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.03370384842026" y="0" width="0.9662961515797235" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="219.2080922278228" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="219.2080922278228" y="0" width="103.49826316115032" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="322.7063553889731" y="0" width="42.45617712082577" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="365.1625325097989" y="0" width="31.71633840522304" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="396.87887091502193" y="0" width="30.70662479288397" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="427.58549570790586" y="0" width="23.45129645137275" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="451.03679215927866" y="0" width="7.9820924896909045" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.01888464896956" y="0" width="0.98111535103047" height="8" fill="#ededed"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1383,7 +1383,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>moonrailgun/vtubeleaf</span>
-                                        <span>starred 12 days ago</span>
+                                        <span>starred 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Local Live2D avatar tracking for meetings, powered by Tauri and MediaPipe.</div>
@@ -1404,7 +1404,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        24
+                                        25
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1436,7 +1436,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>erodozer/open-vt</span>
-                                        <span>starred 12 days ago</span>
+                                        <span>starred 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Open-Source 2D Vtuber software</div>
@@ -1558,7 +1558,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 10 Dec 2026, 12:46:05 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 11 Dec 2026, 05:32:00 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
