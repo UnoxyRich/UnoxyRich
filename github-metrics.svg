@@ -1336,7 +1336,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>KirinAu/LuckyBar</span>
-                                        <span>starred 15 hours ago</span>
+                                        <span>starred 21 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">One macOS menu bar icon for battery, Wi-Fi and volume, with live CPU, memory and network speed</div>
@@ -1389,7 +1389,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>MindReset/dot_open_platform</span>
-                                        <span>starred 8 days ago</span>
+                                        <span>starred 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Open hardware resources for Dot devices, including enclosure files, GPIO maps, display drivers, and firmware bring-up docs.</div>
@@ -1564,7 +1564,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 17 Dec 2026, 09:11:17 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 17 Dec 2026, 15:52:30 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
